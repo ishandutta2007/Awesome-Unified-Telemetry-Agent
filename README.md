@@ -22,20 +22,13 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Datadog Agent](https://docs.datadoghq.com/agent/)**  
-  **Unified host agent for metrics, traces, and logs**—deployed via Helm, Operator, DaemonSet, or one-step Docker install. **Agent 5** is legacy; **Agent 6/7** are current . **Capabilities**: collects host metrics, APM traces, logs, live processes, and network performance; integrates with 850+ services. **Best for**: Datadog customers wanting deep automatic instrumentation and a managed backend—accepting that the proprietary agent is one more daemon per host .
-
-- **[Elastic Agent](https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html)**  
-  **Single, unified agent for logs, metrics, and security data**—installed once per host, managed centrally via Fleet in Kibana . **Restrictions**: only one Elastic Agent per host (containerized agents with distinct volume mounts are exempt); requires writable filesystem and superuser permissions . **Flavors**: **Basic** (default) includes core components; **Servers** flavor (9.0+) adds full pre-9.x functionality—for full capability in 9.0+, install the servers flavor . **Integrations**: powered by Elastic Agent for Nginx, Google Pub/Sub, and more . **Best for**: Elastic-centric organizations wanting a single agent managed through Fleet—accepting the one-agent-per-host restriction and flavor selection requirement .
-
-- **[Dynatrace OneAgent](https://docs.dynatrace.com/docs/ingest-from/dynatrace-oneagent)**  
-  **Full-stack auto-instrumentation agent**—one agent per host, automatically discovers processes, instruments code, and collects metrics, traces, and logs . **OneAgent 1.351** adds Micronaut 5.x HTTP client instrumentation (Graal, JDK 25+), JMS 2.0/3.0 for z/OS Java, Python 3.15 support, Azure Linux 3/4, and SUSE Linux Enterprise Server 16 on s390 . **Deployment**: bare metal, containers, Kubernetes; Docker container requires privileged mode . **Best for**: enterprises wanting deep code-level instrumentation with automatic discovery—accepting proprietary agent and Dynatrace backend dependency .
-
-- **[New Relic Infrastructure Agent](https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/)**  
-  **Host metrics agent for New Relic**—supports Linux x86_64, Windows x86_64, ARM64 (AWS Graviton 2), macOS x86_64 and Apple silicon . **v1.73.0** adds least-privileged service account support on Windows, upgrade preservation of service accounts, and MSI rollback safety . **Best for**: New Relic customers wanting host-level metrics with the option to run under least-privileged accounts—accepting that it collects infrastructure metrics, not full APM traces.
-
-- **[Sumo Logic Collector](https://docs.sumologic.com/)**  
-  **Installed collector for Sumo Logic**—configured via `collector.properties` for internal processes, log ingestion, and forwarding . **Parameters**: `collector.pipeline.maxMessageCount` (default 1000), `collector.pipeline.maxMessagesSize` (default 1 MB), multiline detection up to 512 KB . **Best for**: Sumo Logic customers wanting on-premises log collection with configurable internal pipeline settings.
+| Platform | Description | Best For | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Agent](https://docs.datadoghq.com/agent/)** | Unified host agent for metrics, traces, and logs—deployed via Helm, Operator, DaemonSet, or Docker; integrates with 850+ services. | Datadog customers wanting deep automatic instrumentation and a managed backend. | Starts at $15/host/mo (Infrastructure Pro, annual) | Up to 5 hosts, 1-day metric retention (no APM/logs) |
+| **[Elastic Agent](https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html)** | Single, unified agent for logs, metrics, and security data—installed once per host and managed centrally via Fleet in Kibana. | Elastic-centric organizations wanting a single agent managed through Fleet. | Starts at $99/mo (Elastic Cloud Hosted Standard; Serverless ~$24–$27/mo) | 14-day free trial (8GB RAM, 240GB storage); Self-Managed Basic tier free forever |
+| **[Dynatrace OneAgent](https://docs.dynatrace.com/docs/ingest-from/dynatrace-oneagent)** | Full-stack auto-instrumentation agent—automatically discovers processes, instruments code, and collects metrics, traces, and logs. | Enterprises wanting deep code-level instrumentation with automatic discovery. | Starts at $0.01/hr per host (~$7/mo Foundation & Discovery; $0.04/hr Infra) | 15-day free trial, no credit card required |
+| **[New Relic Infrastructure Agent](https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/)** | Host metrics agent for New Relic—supports Linux, Windows, ARM64, and macOS with least-privileged service account support. | New Relic customers wanting host-level metrics with least-privileged accounts. | Starts at $0.40/GB ingested beyond 100 GB (plus user seat fees) | 100 GB/mo data ingest, 1 Full Platform user, unlimited Basic users |
+| **[Sumo Logic Collector](https://docs.sumologic.com/)** | Installed collector for Sumo Logic—configured via `collector.properties` for internal processes, log ingestion, and forwarding. | Sumo Logic customers wanting on-premises log collection with configurable pipelines. | Starts at $0.15/credit (Essentials plan) | 20 daily credits, 7-day retention, up to 3 users (30-day trial available) |
 
 ## Open-Source GitHub Projects
 
