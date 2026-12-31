@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Unified Telemetry Agent Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="80" x2="1200" y2="80" />
+    <line x1="0" y1="160" x2="1200" y2="160" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="320" />
+    <line x1="400" y1="0" x2="400" y2="320" />
+    <line x1="600" y1="0" x2="600" y2="320" />
+    <line x1="800" y1="0" x2="800" y2="320" />
+    <line x1="1000" y1="0" x2="1000" y2="320" />
+  </g>
+
+  <!-- Animated Telemetry Pulse Line (Background Layer) -->
+  <path d="M 0 250 L 180 250 L 220 210 L 260 270 L 300 190 L 340 250 L 580 250 L 620 200 L 660 265 L 700 185 L 740 250 L 980 250 L 1020 215 L 1060 260 L 1100 225 L 1200 250"
+        fill="none" stroke="url(#pulseGrad)" stroke-width="3" stroke-dasharray="12 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Floating Signal Pills (Background Layer) -->
+  <g opacity="0.35">
+    <rect x="850" y="42" width="96" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5">
+      <animate attributeName="y" values="42;34;42" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <text x="898" y="61" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" text-anchor="middle">
+      METRICS
+      <animate attributeName="y" values="61;53;61" dur="4s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="970" y="68" width="84" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="1.5">
+      <animate attributeName="y" values="68;76;68" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="1012" y="87" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#818cf8" text-anchor="middle">
+      LOGS
+      <animate attributeName="y" values="87;95;87" dur="4.5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="1075" y="42" width="88" height="28" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1.5">
+      <animate attributeName="y" values="42;36;42" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="1119" y="61" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#c084fc" text-anchor="middle">
+      TRACES
+      <animate attributeName="y" values="61;55;61" dur="3.8s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g>
+    <rect x="64" y="88" width="8" height="118" rx="4" fill="url(#accentGrad)" />
+    <text x="92" y="136" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Unified Telemetry Agent
+    </text>
+    <text x="92" y="178" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Observability Pipelines
+    </text>
+    <text x="92" y="212" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      SINGLE-AGENT COLLECTION • OPENTELEMETRY • MULTI-SIGNAL PROCESSING
+    </text>
+  </g>
+</svg>

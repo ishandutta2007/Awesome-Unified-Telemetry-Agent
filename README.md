@@ -1,3 +1,5 @@
+![Awesome Unified Telemetry Agent Banner](assets/banner.svg)
+
 # Awesome Unified Telemetry Agent
 
 ## Top Unified Telemetry Agents & Observability Pipelines
