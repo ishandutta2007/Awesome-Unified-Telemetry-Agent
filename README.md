@@ -16,17 +16,18 @@ This repository tracks notable **SaaS observability platforms** and **open-sourc
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global observability and telemetry pipeline market is estimated at **$25B–$30B+** annually, driven by cloud-native infrastructure, microservices, and AI-assisted operations. The SaaS backend layer is **moderately fragmented**—led by major incumbents like Datadog, Dynatrace, and Elastic—while the **collector layer is rapidly consolidating around open-source standards** such as OpenTelemetry and Fluent Bit to avoid vendor lock-in.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -36,7 +37,7 @@ The global observability and telemetry pipeline market is estimated at **$25B–
 | **[New Relic Infrastructure Agent](https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/)** | Host metrics agent for New Relic—supports Linux, Windows, ARM64, and macOS with least-privileged service account support. | New Relic customers wanting host-level metrics with least-privileged accounts. | Starts at $0.40/GB ingested beyond 100 GB (plus user seat fees) | 100 GB/mo data ingest, 1 Full Platform user, unlimited Basic users | $6.5B buyout valuation (~$1B est. rev) |
 | **[Sumo Logic Collector](https://docs.sumologic.com/)** | Installed collector for Sumo Logic—configured via `collector.properties` for internal processes, log ingestion, and forwarding. | Sumo Logic customers wanting on-premises log collection with configurable pipelines. | Starts at $0.15/credit (Essentials plan) | 20 daily credits, 7-day retention, up to 3 users (30-day trial available) | $1.7B buyout valuation (~$350M est. rev) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   **Real-time infrastructure and application monitoring agent**—zero-configuration per-second metrics, logs, and eBPF-based system insights with an embedded web UI. **Best for**: teams wanting instant, high-granularity host and container telemetry with minimal setup.
@@ -67,7 +68,7 @@ The global observability and telemetry pipeline market is estimated at **$25B–
 
 **Frameworks for building custom systems**: For **a universal pipeline that fans out to any backend**, **OpenTelemetry Collector** is the vendor-neutral standard—one binary, OTLP ingest, and exporters to Datadog, New Relic, Splunk, Grafana Cloud, ClickHouse, S3 . For **lightweight log collection on resource-constrained nodes**, **Fluent Bit** delivers 5–10 MB idle memory and 15 billion+ downloads . For **Grafana-centric teams needing Prometheus and OTel in one collector**, **Grafana Alloy** provides native pipelines for both . For **metrics-first collection with 300+ input plugins**, **Telegraf** covers OS, databases, queues, and IoT . **No open-source project matches Datadog Agent's or Dynatrace OneAgent's automatic code-level instrumentation and managed backend**—open-source collectors require you to configure instrumentation and operate the backend .
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -76,7 +77,7 @@ The global observability and telemetry pipeline market is estimated at **$25B–
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **OpenTelemetry Collector vs. Fluent Bit are complementary, not competing**: Fluent Bit is the **lightweight specialist for log collection** (5–10 MB idle memory, C-based, 15B+ downloads) . OpenTelemetry Collector is the **generalist for all telemetry types** (30–50 MB minimal, 100–300 MB under load) . Running them together—Fluent Bit at the edge, OTel Collector centrally—often gives the best results .
