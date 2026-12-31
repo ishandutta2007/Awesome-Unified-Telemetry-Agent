@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global observability and telemetry pipeline market is estimated at **$25B–$30B+** annually, driven by cloud-native infrastructure, microservices, and AI-assisted operations. The SaaS backend layer is **moderately fragmented**—led by major incumbents like Datadog, Dynatrace, and Elastic—while the **collector layer is rapidly consolidating around open-source standards** such as OpenTelemetry and Fluent Bit to avoid vendor lock-in.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
