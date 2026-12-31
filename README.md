@@ -1,6 +1,6 @@
 # Awesome-Unified-Telemetry-Agent
 
-# Top Unified Telemetry Agent Ecosystem
+## Top Unified Telemetry Agent Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Single-Agent Collection, Multi-Signal Processing & Self-Hosted Pipelines*  
