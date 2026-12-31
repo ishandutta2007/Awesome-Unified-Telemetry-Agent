@@ -92,6 +92,10 @@ Star the repo if you find it useful!
 - **New Relic Infrastructure Agent does not collect APM traces**: It collects **host metrics**—for APM traces, you need a separate language-specific agent or OpenTelemetry instrumentation . The v1.73.0 release adds least-privileged service account support on Windows—a security improvement for enterprise deployments .
 - **Cribl Edge is tied to Cribl Stream**: It is a **commercial product** that routes data to Cribl Stream—not a standalone open-source collector. The sources (Windows Event Forwarder, TCP raw) require Cribl Stream for full pipeline processing .
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Unified-Telemetry-Agent&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Unified-Telemetry-Agent&type=date&legend=top-left)
+
 ---
 
 **Made for platform engineers, SREs, and observability architects evaluating unified telemetry collection and pipeline infrastructure.**  
