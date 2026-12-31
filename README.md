@@ -45,28 +45,28 @@ The global observability and telemetry pipeline market is estimated at **$25B–
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   **Real-time infrastructure and application monitoring agent**—zero-configuration per-second metrics, logs, and eBPF-based system insights with an embedded web UI. **Best for**: teams wanting instant, high-granularity host and container telemetry with minimal setup.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance observability data pipeline written in Rust**—collects, transforms (via Vector Remap Language / VRL), and routes logs and metrics to dozens of destinations. **Best for**: teams wanting programmable, memory-safe transforms and high-throughput log/metric routing.
 
-- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
   **Metrics collection agent with 300+ input plugins**—single static binary, easy installation via binary downloads, Homebrew, Linux packages, Docker, or build from source. **Input plugins**: OS metrics, databases, message queues, network services, IoT sensors; polling and service inputs (Kafka, MQTT, webhooks). **No plugin for your source?** Use `exec`/`execd` to run any program, `file`/`tail` to read files, or `http`/`http_listener_v2` to poll or listen. **Best for**: metrics-first collection with broad plugin coverage—accepting that traces and logs support is not its primary focus.
 
-- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
+- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
   **Unified logging layer (CNCF graduated)**—Ruby-based log collector and forwarder with a massive ecosystem of 1,000+ community plugins. **Best for**: legacy or complex log pipelines needing broad Ruby plugin compatibility.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **High-performance telemetry agent for logs, metrics, and traces**—written in C, designed for embedded and containerized environments. **Resource footprint**: **5–10 MB memory at idle**, processes thousands of log records per second with minimal CPU. **Scale**: deployed **over 10 million times daily**, surpassed **15 billion downloads**; CNCF graduated project under the Fluentd umbrella. **Plugins**: 70+ built-in for Inputs, Filters, and Outputs; SQL stream processing; built-in TLS/SSL; Prometheus and OpenTelemetry compatible. **Best for**: Kubernetes and resource-constrained environments needing lightweight log collection—accepting that metrics and traces support is more basic than OpenTelemetry Collector.
 
-- **[OpenTelemetry Collector Core](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector Core](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   **Core vendor-neutral telemetry collector**—the minimal distribution with essential components (OTLP, Jaeger, Prometheus, batch, memory_limiter) for lightweight deployments. **Best for**: teams wanting a smaller collector footprint with only core OTel components.
 
-- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   **Vendor-neutral telemetry pipeline**—receives traces, metrics, and logs over OTLP (gRPC 4317, HTTP 4318), processes them (sampling, batching, PII redaction, Kubernetes metadata enrichment), and exports to any backend: Datadog, New Relic, Splunk, Honeycomb, Grafana Cloud, Tempo, Mimir, Loki, ClickHouse, S3. **Custom distributions**: use the OpenTelemetry Collector Builder to include only the components you need. **Best for**: teams wanting a universal pipeline that fans out to any combination of backends—accepting that you manage the collector configuration and deployment yourself.
 
-- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
   **OpenTelemetry Collector distribution with native Prometheus pipelines**—one collector for metrics (Prometheus and OTel), logs (Loki and OTel), traces, and profiles. **Components**: 50+ OTel components including community-maintained Datadog Exporter and Splunk HEC exporter. **Enterprise features**: native clustering for production scale, built-in Vault support. **Best for**: Grafana-centric teams wanting one collector for Prometheus and OTel signals—accepting that some upstream OTel components are not bundled by default.
 
 - **[Cribl Edge](https://cribl.io/edge/)** *(Commercial / Free tier available)*  
