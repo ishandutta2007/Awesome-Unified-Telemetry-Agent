@@ -100,3 +100,9 @@ Star the repo if you find it useful!
 
 **Made for platform engineers, SREs, and observability architects evaluating unified telemetry collection and pipeline infrastructure.**  
 Let's make agent choices more open, signal-aware, and honestly scoped.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Unified Telemetry Agent**! If you found this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing 📢** the repository with your team and community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
