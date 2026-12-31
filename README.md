@@ -1,12 +1,12 @@
-# Awesome-Unified-Telemetry-Agent
+# Awesome Unified Telemetry Agent
 
-## Top Unified Telemetry Agent Ecosystem
+## Top Unified Telemetry Agents & Observability Pipelines
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Single-Agent Collection, Multi-Signal Processing & Self-Hosted Pipelines*  
-**Last updated: March 2026**
+**Curated List of SaaS Platforms & Open-Source GitHub Projects for Metrics, Logs, Traces, and Profiles**  
+*Focused on Single-Agent Collection, OpenTelemetry Pipelines, Multi-Signal Processing & Self-Hosted Telemetry*  
+**Last updated: December 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Unified Telemetry Agents**. These tools consolidate metrics, logs, traces, and profiles into a single collection layer—replacing the operational sprawl of running separate agents for each signal and each vendor with one binary, one configuration language, and one pipeline that fans out to any backend .
+This repository tracks notable **SaaS observability platforms** and **open-source telemetry projects** for **Unified Telemetry Agents**. These tools consolidate metrics, logs, traces, and continuous profiles into a single collection layer—replacing the operational sprawl of running separate agents for each signal and vendor with one binary, one configuration language, and one observability pipeline that fans out to any backend.
 
 **Examples** include OpenTelemetry Collector, Fluent Bit, Grafana Alloy, Datadog Agent, Elastic Agent, Dynatrace OneAgent, New Relic Infrastructure Agent, Telegraf, Cribl Edge, and their open-source equivalents (the category leaders and notable projects).
 
